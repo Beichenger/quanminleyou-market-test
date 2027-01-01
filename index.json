@@ -1,1 +1,39 @@
-{"blacklist":[],"indexVersion":1,"modules":[{"authorId":"beichenger","changelog":"v0.5.2：五轴连环掉落与三轴经典拉杆双模式，虚拟银两休闲娱乐。（测试市场收录）","cover":"covers/com.beicheng.luckyslot.png","description":"武侠江湖老虎机双模式：五轴连环掉落与三轴经典拉杆，虚拟银两休闲娱乐。","developer":"北城工作室","downloadUrl":"https://github.com/Beichenger/fangcun-market-test/releases/download/hongyun-v0.5.2/hongyun-v0.5.2-any.vpm","icon":"icons/com.beicheng.luckyslot.png","id":"com.beicheng.luckyslot","latestVersion":"0.5.2","latestVersionCode":7,"minPlatformVersion":1,"name":"鸿运江湖","packageSha256":"beb32e38382649405e4c699339e5d17ae6fa7d5c85559859340b29a512c73d8d","packageSize":450773,"publishedAt":"2027-01-01T00:00:00+08:00","sdk":12,"tags":["休闲","老虎机","江湖"],"versions":[{"downloadUrl":"https://github.com/Beichenger/fangcun-market-test/releases/download/hongyun-v0.5.2/hongyun-v0.5.2-any.vpm","packageSha256":"beb32e38382649405e4c699339e5d17ae6fa7d5c85559859340b29a512c73d8d","packageSize":450773,"version":"0.5.2","versionCode":7}]}],"updatedAt":"2027-01-01T00:00:00+08:00"}
+{
+  "blacklist": [],
+  "indexVersion": 2,
+  "modules": [
+    {
+      "authorId": "beichenger",
+      "changelog": "v0.5.2：五轴连环掉落与三轴经典拉杆双模式，虚拟银两休闲娱乐。（测试市场收录）",
+      "cover": "covers/com.beicheng.luckyslot.png",
+      "description": "武侠江湖老虎机双模式：五轴连环掉落与三轴经典拉杆，虚拟银两休闲娱乐。",
+      "developer": "北城工作室",
+      "downloadUrl": "https://github.com/Beichenger/quanminleyou-market-test/releases/download/hongyun-v0.5.2/hongyun-v0.5.2-any.vpm",
+      "icon": "icons/com.beicheng.luckyslot.png",
+      "id": "com.beicheng.luckyslot",
+      "latestVersion": "0.5.2",
+      "latestVersionCode": 7,
+      "minPlatformVersion": 1,
+      "name": "鸿运江湖",
+      "packageSha256": "beb32e38382649405e4c699339e5d17ae6fa7d5c85559859340b29a512c73d8d",
+      "packageSize": 450773,
+      "publishedAt": "2027-01-01T00:00:00+08:00",
+      "sdk": 12,
+      "tags": [
+        "休闲",
+        "老虎机",
+        "江湖"
+      ],
+      "versions": [
+        {
+          "downloadUrl": "https://github.com/Beichenger/quanminleyou-market-test/releases/download/hongyun-v0.5.2/hongyun-v0.5.2-any.vpm",
+          "packageSha256": "beb32e38382649405e4c699339e5d17ae6fa7d5c85559859340b29a512c73d8d",
+          "packageSize": 450773,
+          "version": "0.5.2",
+          "versionCode": 7
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2027-01-01T13:38:00+08:00"
+}
